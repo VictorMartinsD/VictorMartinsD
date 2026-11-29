@@ -664,9 +664,9 @@ const victor = {
 
 <!-- prettier-ignore-start -->
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-361%20hrs%2050%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-363%20hrs%2028%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-57%20hrs%206%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-58%20hrs%2042%20mins-blue?style=flat)
 
 **Eu sou diurno 🐤** 
 
@@ -692,28 +692,29 @@ Domingo                  127 commits         ███░░░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 32 mins (26.67%)
+⏱ AI Coding Time: 6 hrs 8 mins (32.63%)
 
-✍️ 1,555 lines written by AI, 594 lines written by hand (72.36% AI-written)
+✍️ 2,341 lines written by AI, 595 lines written by hand (79.73% AI-written)
 
-🔤 1,012,957 Input Tokens, 283,404 Output Tokens
+🔤 1,312,952 Input Tokens, 323,412 Output Tokens
 
-💵 $15.96 Estimated AI Cost This Week
+💵 $16.23 Estimated AI Cost This Week
 
-🧠 21 AI Sessions, 36 AI Prompts
+🧠 29 AI Sessions, 58 AI Prompts
 
-Code                     950 lines           ███████████████░░░░░░░░░░   60.70 % 
-GPT                      615 lines           ██████████░░░░░░░░░░░░░░░   39.30 % 
+GPT                      1,534 lines         ███████████████░░░░░░░░░░   59.71 % 
+Code                     950 lines           █████████░░░░░░░░░░░░░░░░   36.98 % 
+Vscode                   85 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 72.36% of written lines came from AI
-📄 Detailed Prompter — average 1,420 characters per prompt
+🤖 AI-Driven — 79.73% of written lines came from AI
+📄 Detailed Prompter — average 1,233 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 33.03% of changed lines were hand-edited
+🚀 High AI Trust — 23.31% of changed lines were hand-edited
 ```
 
 
- Last Updated on 28/11/2026 14:49:07 UTC
+ Last Updated on 29/11/2026 14:49:52 UTC
 <!--END_SECTION:waka-->
 <!-- prettier-ignore-end -->
 
