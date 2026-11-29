@@ -728,14 +728,12 @@ GPT                      615 lines           ██████████░�
 </div>
 
 <!-- START_SECTION:starred -->
-
+- [**obra/superpowers**](https://github.com/obra/superpowers) — An agentic skills framework & software development methodology that works.  
+  `Shell` • ⭐ 329.3k
 - [**codecrafters-io/build-your-own-x**](https://github.com/codecrafters-io/build-your-own-x) — Master programming by recreating your favorite technologies from scratch.  
-  `Markdown` • ⭐ 566.1k
+  `Markdown` • ⭐ 566.3k
 - [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.  
-  `TypeScript` • ⭐ 91.7k
-- [**vercel/ai**](https://github.com/vercel/ai) — The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents  
-  `TypeScript` • ⭐ 28.3k
-
+  `TypeScript` • ⭐ 92.2k
 <!-- END_SECTION:starred -->
 
 <hr />
