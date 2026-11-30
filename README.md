@@ -632,17 +632,17 @@ const victor = {
 
 <!--START_SECTION:recent-activity-->
 
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `fix(web): fix refund search typing errors` · [`7aab30d`](https://github.com/VictorMartinsD/refund-fullstack/commit/7aab30d61200efdff8873e6aa8e7001e943b636c) · 29/11/2026
+
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(web): add centered creator footer` · [`14a6d67`](https://github.com/VictorMartinsD/refund-fullstack/commit/14a6d6715379f9847c2d3f44e6dd199d69487cfd) · 29/11/2026
+
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `chore: remove redundant gitignore files and adjust sign-in message sp…` · [`82658d1`](https://github.com/VictorMartinsD/refund-fullstack/commit/82658d166f22a479ffad8a18044539affb69e894) · 29/11/2026
+
 **[template-base-fullstack](https://github.com/VictorMartinsD/template-base-fullstack)** · `docs: add fullstack template README` · [`c744047`](https://github.com/VictorMartinsD/template-base-fullstack/commit/c74404783d6580902c4185327b2bfdd14e62c9f3) · 28/11/2026
 
 **[template-base-fullstack](https://github.com/VictorMartinsD/template-base-fullstack)** · `chore: scaffold fullstack project template` · [`fa71e56`](https://github.com/VictorMartinsD/template-base-fullstack/commit/fa71e56ae3500c66ebda70e71e4e253f724786c1) · 28/11/2026
 
 **[helpdesk-fullstack](https://github.com/VictorMartinsD/helpdesk-fullstack)** · `docs: add initial project README` · [`8f76777`](https://github.com/VictorMartinsD/helpdesk-fullstack/commit/8f7677767b109c08f4f59527b17bd2861aba9061) · 27/11/2026
-
-**[helpdesk-fullstack](https://github.com/VictorMartinsD/helpdesk-fullstack)** · `chore: initialize helpdesk fullstack project structure` · [`cbca91c`](https://github.com/VictorMartinsD/helpdesk-fullstack/commit/cbca91c40f0791c5f5abd7e12f2f4d731f57b412) · 27/11/2026
-
-**[task-management-api](https://github.com/VictorMartinsD/task-management-api)** · `docs: add initial README with project overview and development status` · [`a55d57c`](https://github.com/VictorMartinsD/task-management-api/commit/a55d57cf70b78cb34d59ac53acd2554ff737e0c1) · 27/11/2026
-
-**[task-management-api](https://github.com/VictorMartinsD/task-management-api)** · `chore: initialize task-management-api project structure and configura…` · [`8900c5f`](https://github.com/VictorMartinsD/task-management-api/commit/8900c5fb22e9f2965d10584e0d0cf1f73030f50c) · 27/11/2026
 
 <!--END_SECTION:recent-activity-->
 
