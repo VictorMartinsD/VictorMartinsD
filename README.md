@@ -729,12 +729,14 @@ Vscode                   85 lines            █░░░░░░░░░░�
 </div>
 
 <!-- START_SECTION:starred -->
+
 - [**obra/superpowers**](https://github.com/obra/superpowers) — An agentic skills framework & software development methodology that works.  
   `Shell` • ⭐ 330.1k
 - [**codecrafters-io/build-your-own-x**](https://github.com/codecrafters-io/build-your-own-x) — Master programming by recreating your favorite technologies from scratch.  
   `Markdown` • ⭐ 566.5k
 - [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.  
   `TypeScript` • ⭐ 92.9k
+
 <!-- END_SECTION:starred -->
 
 <hr />
