@@ -632,11 +632,11 @@ const victor = {
 
 <!--START_SECTION:recent-activity-->
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `fix(web): fix refund search typing errors` · [`7aab30d`](https://github.com/VictorMartinsD/refund-fullstack/commit/7aab30d61200efdff8873e6aa8e7001e943b636c) · 29/11/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `chore(vercel): add SPA rewrite rule` · [`68d1010`](https://github.com/VictorMartinsD/refund-fullstack/commit/68d1010e750d179955c1aa2f12142f8c6d3c012f) · 30/11/2026
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(web): add centered creator footer` · [`14a6d67`](https://github.com/VictorMartinsD/refund-fullstack/commit/14a6d6715379f9847c2d3f44e6dd199d69487cfd) · 29/11/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(web): add page and social preview metadata` · [`d490862`](https://github.com/VictorMartinsD/refund-fullstack/commit/d4908629559f112d5be318db02c185ab815ff45a) · 30/11/2026
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `chore: remove redundant gitignore files and adjust sign-in message sp…` · [`82658d1`](https://github.com/VictorMartinsD/refund-fullstack/commit/82658d166f22a479ffad8a18044539affb69e894) · 29/11/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `fix(api): prepare runtime configuration for Render` · [`00cb7a8`](https://github.com/VictorMartinsD/refund-fullstack/commit/00cb7a895f4933c1a670cc52c812a549037a998f) · 30/11/2026
 
 **[template-base-fullstack](https://github.com/VictorMartinsD/template-base-fullstack)** · `docs: add fullstack template README` · [`c744047`](https://github.com/VictorMartinsD/template-base-fullstack/commit/c74404783d6580902c4185327b2bfdd14e62c9f3) · 28/11/2026
 
