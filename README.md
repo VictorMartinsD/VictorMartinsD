@@ -729,14 +729,12 @@ Vscode                   85 lines            █░░░░░░░░░░�
 </div>
 
 <!-- START_SECTION:starred -->
-
+- [**nanocoai/nanoclaw**](https://github.com/nanocoai/nanoclaw) — Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.  
+  `TypeScript` • ⭐ 31.2k
 - [**obra/superpowers**](https://github.com/obra/superpowers) — An agentic skills framework & software development methodology that works.  
-  `Shell` • ⭐ 330.1k
+  `Shell` • ⭐ 331.4k
 - [**codecrafters-io/build-your-own-x**](https://github.com/codecrafters-io/build-your-own-x) — Master programming by recreating your favorite technologies from scratch.  
-  `Markdown` • ⭐ 566.5k
-- [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.  
-  `TypeScript` • ⭐ 92.9k
-
+  `Markdown` • ⭐ 566.7k
 <!-- END_SECTION:starred -->
 
 <hr />
