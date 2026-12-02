@@ -632,11 +632,11 @@ const victor = {
 
 <!--START_SECTION:recent-activity-->
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `chore(vercel): add SPA rewrite rule` · [`68d1010`](https://github.com/VictorMartinsD/refund-fullstack/commit/68d1010e750d179955c1aa2f12142f8c6d3c012f) · 30/11/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `docs: add loading flash debugging report` · [`fae3a2e`](https://github.com/VictorMartinsD/refund-fullstack/commit/fae3a2eaae5e88244cf3bcd8a067adfc1204fc2e) · 01/12/2026
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(web): add page and social preview metadata` · [`d490862`](https://github.com/VictorMartinsD/refund-fullstack/commit/d4908629559f112d5be318db02c185ab815ff45a) · 30/11/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `fix: prevent upload form flash on manager refund details` · [`93aab4a`](https://github.com/VictorMartinsD/refund-fullstack/commit/93aab4a634b4d4e30a7ba5b09dbd36694edc0195) · 01/12/2026
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `fix(api): prepare runtime configuration for Render` · [`00cb7a8`](https://github.com/VictorMartinsD/refund-fullstack/commit/00cb7a895f4933c1a670cc52c812a549037a998f) · 30/11/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `fix: prevent flashes during route transitions` · [`fa54090`](https://github.com/VictorMartinsD/refund-fullstack/commit/fa54090563d5cf92f9459c95e23ea4ecc5ae6a28) · 01/12/2026
 
 **[template-base-fullstack](https://github.com/VictorMartinsD/template-base-fullstack)** · `docs: add fullstack template README` · [`c744047`](https://github.com/VictorMartinsD/template-base-fullstack/commit/c74404783d6580902c4185327b2bfdd14e62c9f3) · 28/11/2026
 
