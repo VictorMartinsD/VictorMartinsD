@@ -632,11 +632,11 @@ const victor = {
 
 <!--START_SECTION:recent-activity-->
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `Merge branch 'main' of https://github.com/VictorMartinsD/refund-fulls…` · [`2e53ee8`](https://github.com/VictorMartinsD/refund-fullstack/commit/2e53ee8591f1a6c21c4c1185e4661f31e5c88b85) · 03/12/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `chore(refund): add overview gif and mobile preview images to public f…` · [`d5bb6d6`](https://github.com/VictorMartinsD/refund-fullstack/commit/d5bb6d68d28eee009372beb15816a3929f12df72) · 04/12/2026
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `docs: add bilingual product specification` · [`89db249`](https://github.com/VictorMartinsD/refund-fullstack/commit/89db24920d222c891e062cb90ad36dd4df95ff51) · 03/12/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(web): format refund amount as BRL while typing` · [`f119956`](https://github.com/VictorMartinsD/refund-fullstack/commit/f119956a579848d3a5a0477aa418cb87b7802fb5) · 04/12/2026
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `docs(nota-de-estudos): update deploy badge to Vercel` · [`b451e1b`](https://github.com/VictorMartinsD/refund-fullstack/commit/b451e1b3830c6162f9f46aae81818d43e857fb57) · 03/12/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(auth): sign in users after registration` · [`5a155c8`](https://github.com/VictorMartinsD/refund-fullstack/commit/5a155c8d027d39784e04fd27c3d231da5708e415) · 04/12/2026
 
 **[template-base-fullstack](https://github.com/VictorMartinsD/template-base-fullstack)** · `docs: add fullstack template README` · [`c744047`](https://github.com/VictorMartinsD/template-base-fullstack/commit/c74404783d6580902c4185327b2bfdd14e62c9f3) · 28/11/2026
 
