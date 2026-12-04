@@ -632,11 +632,11 @@ const victor = {
 
 <!--START_SECTION:recent-activity-->
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `docs(notes): add bilingual study notes for refund-fullstack` · [`188c5f5`](https://github.com/VictorMartinsD/refund-fullstack/commit/188c5f50028565d45bc8957de0e76e66159cd71b) · 02/12/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `Merge branch 'main' of https://github.com/VictorMartinsD/refund-fulls…` · [`2e53ee8`](https://github.com/VictorMartinsD/refund-fullstack/commit/2e53ee8591f1a6c21c4c1185e4661f31e5c88b85) · 03/12/2026
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `docs: add loading flash debugging report` · [`fae3a2e`](https://github.com/VictorMartinsD/refund-fullstack/commit/fae3a2eaae5e88244cf3bcd8a067adfc1204fc2e) · 01/12/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `docs: add bilingual product specification` · [`89db249`](https://github.com/VictorMartinsD/refund-fullstack/commit/89db24920d222c891e062cb90ad36dd4df95ff51) · 03/12/2026
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `fix: prevent upload form flash on manager refund details` · [`93aab4a`](https://github.com/VictorMartinsD/refund-fullstack/commit/93aab4a634b4d4e30a7ba5b09dbd36694edc0195) · 01/12/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `docs(nota-de-estudos): update deploy badge to Vercel` · [`b451e1b`](https://github.com/VictorMartinsD/refund-fullstack/commit/b451e1b3830c6162f9f46aae81818d43e857fb57) · 03/12/2026
 
 **[template-base-fullstack](https://github.com/VictorMartinsD/template-base-fullstack)** · `docs: add fullstack template README` · [`c744047`](https://github.com/VictorMartinsD/template-base-fullstack/commit/c74404783d6580902c4185327b2bfdd14e62c9f3) · 28/11/2026
 
