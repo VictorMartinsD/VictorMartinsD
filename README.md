@@ -664,57 +664,58 @@ const victor = {
 
 <!-- prettier-ignore-start -->
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-367%20hrs%2051%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-368%20hrs%2017%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-62%20hrs%2018%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-62%20hrs%2047%20mins-blue?style=flat)
 
 **Eu sou diurno 🐤** 
 
 ```text
-🌞 Manhã                  457 commits         █████████░░░░░░░░░░░░░░░░   35.90 % 
-🌆 Tarde                  452 commits         █████████░░░░░░░░░░░░░░░░   35.51 % 
-🌃 Noite                  350 commits         ███████░░░░░░░░░░░░░░░░░░   27.49 % 
+🌞 Manhã                  458 commits         █████████░░░░░░░░░░░░░░░░   35.92 % 
+🌆 Tarde                  453 commits         █████████░░░░░░░░░░░░░░░░   35.53 % 
+🌃 Noite                  350 commits         ███████░░░░░░░░░░░░░░░░░░   27.45 % 
 🌙 Madrugada              14 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
 ```
 📅 **Sou mais produtivo em Terça-Feira** 
 
 ```text
-Segunda-Feira            159 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.49 % 
-Terça-Feira              240 commits         █████░░░░░░░░░░░░░░░░░░░░   18.85 % 
-Quarta-Feira             189 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
-Quinta-Feira             189 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
-Sexta-Feira              214 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.81 % 
-Sábado                   152 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.94 % 
-Domingo                  130 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
+Segunda-Feira            159 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.47 % 
+Terça-Feira              240 commits         █████░░░░░░░░░░░░░░░░░░░░   18.82 % 
+Quarta-Feira             189 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.82 % 
+Quinta-Feira             189 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.82 % 
+Sexta-Feira              214 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.78 % 
+Sábado                   153 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
+Domingo                  131 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
 ```
 
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 43 mins (85.48%)
+⏱ AI Coding Time: 4 hrs 36 mins (84.16%)
 
-✍️ 1,590 lines written by AI, 51 lines written by hand (96.89% AI-written)
+✍️ 1,051 lines written by AI, 76 lines written by hand (93.26% AI-written)
 
-🔤 1,496,206 Input Tokens, 592,687 Output Tokens
+🔤 1,426,558 Input Tokens, 476,379 Output Tokens
 
-💵 $1.09 Estimated AI Cost This Week
+💵 $1.50 Estimated AI Cost This Week
 
-🧠 19 AI Sessions, 82 AI Prompts
+🧠 13 AI Sessions, 71 AI Prompts
 
-GPT                      1,789 lines         ████████████████████████░   95.46 % 
-Vscode                   85 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   04.54 % 
+GPT                      870 lines           ███████████████████░░░░░░   77.89 % 
+Github-Copilot           247 lines           ██████░░░░░░░░░░░░░░░░░░░   22.11 % 
+Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.89% of written lines came from AI
-📄 Detailed Prompter — average 832 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 3.4% of changed lines were hand-edited
+🤖 AI-Driven — 93.26% of written lines came from AI
+📄 Detailed Prompter — average 732 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 6.99% of changed lines were hand-edited
 ```
 
 
- Last Updated on 05/12/2026 14:58:05 UTC
+ Last Updated on 06/12/2026 14:57:08 UTC
 <!--END_SECTION:waka-->
 <!-- prettier-ignore-end -->
 
