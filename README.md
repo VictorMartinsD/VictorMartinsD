@@ -632,11 +632,11 @@ const victor = {
 
 <!--START_SECTION:recent-activity-->
 
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(signup): add password visibility toggles` · [`102a39a`](https://github.com/VictorMartinsD/refund-fullstack/commit/102a39aa7d3bb90d382d0fba6d522b47f1084cc2) · 06/12/2026
+
 **[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(auth): add real-time password validation` · [`d83ae31`](https://github.com/VictorMartinsD/refund-fullstack/commit/d83ae310466ef2d3c5fec9c8c030ffeee563adc8) · 05/12/2026
 
 **[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `chore(refund): add overview gif and mobile preview images to public f…` · [`d5bb6d6`](https://github.com/VictorMartinsD/refund-fullstack/commit/d5bb6d68d28eee009372beb15816a3929f12df72) · 04/12/2026
-
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(web): format refund amount as BRL while typing` · [`f119956`](https://github.com/VictorMartinsD/refund-fullstack/commit/f119956a579848d3a5a0477aa418cb87b7802fb5) · 04/12/2026
 
 **[template-base-fullstack](https://github.com/VictorMartinsD/template-base-fullstack)** · `docs: add fullstack template README` · [`c744047`](https://github.com/VictorMartinsD/template-base-fullstack/commit/c74404783d6580902c4185327b2bfdd14e62c9f3) · 28/11/2026
 
