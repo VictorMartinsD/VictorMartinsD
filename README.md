@@ -664,9 +664,9 @@ const victor = {
 
 <!-- prettier-ignore-start -->
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-368%20hrs%2017%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-368%20hrs%2038%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-62%20hrs%2047%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-63%20hrs%205%20mins-blue?style=flat)
 
 **Eu sou diurno 🐤** 
 
@@ -692,30 +692,29 @@ Domingo                  131 commits         ███░░░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 36 mins (84.16%)
+⏱ AI Coding Time: 3 hrs 50 mins (86.57%)
 
-✍️ 1,051 lines written by AI, 76 lines written by hand (93.26% AI-written)
+✍️ 1,586 lines written by AI, 36 lines written by hand (97.78% AI-written)
 
-🔤 1,426,558 Input Tokens, 476,379 Output Tokens
+🔤 1,140,794 Input Tokens, 399,824 Output Tokens
 
-💵 $1.50 Estimated AI Cost This Week
+💵 $1.21 Estimated AI Cost This Week
 
-🧠 13 AI Sessions, 71 AI Prompts
+🧠 13 AI Sessions, 56 AI Prompts
 
-GPT                      870 lines           ███████████████████░░░░░░   77.89 % 
-Github-Copilot           247 lines           ██████░░░░░░░░░░░░░░░░░░░   22.11 % 
+Github-Copilot           907 lines           ██████████████░░░░░░░░░░░   57.04 % 
+GPT                      683 lines           ███████████░░░░░░░░░░░░░░   42.96 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 93.26% of written lines came from AI
-📄 Detailed Prompter — average 732 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 6.99% of changed lines were hand-edited
+🤖 AI-Driven — 97.78% of written lines came from AI
+📄 Detailed Prompter — average 828 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 2.69% of changed lines were hand-edited
 ```
 
 
- Last Updated on 06/12/2026 14:57:08 UTC
+ Last Updated on 07/12/2026 17:59:14 UTC
 <!--END_SECTION:waka-->
 <!-- prettier-ignore-end -->
 
