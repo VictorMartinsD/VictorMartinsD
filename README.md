@@ -632,11 +632,11 @@ const victor = {
 
 <!--START_SECTION:recent-activity-->
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(profile): add display name editing` · [`47668df`](https://github.com/VictorMartinsD/refund-fullstack/commit/47668df6d5d31a5331a619a7e6f465d4cb8e0dac) · 07/12/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `Merge branch 'main' of https://github.com/VictorMartinsD/refund-fulls…` · [`b2045e4`](https://github.com/VictorMartinsD/refund-fullstack/commit/b2045e4e0cea914999761081ba4ee5867c31be99) · 08/12/2026
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(signup): add password visibility toggles` · [`102a39a`](https://github.com/VictorMartinsD/refund-fullstack/commit/102a39aa7d3bb90d382d0fba6d522b47f1084cc2) · 06/12/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(profile): add password change flow` · [`0d679ab`](https://github.com/VictorMartinsD/refund-fullstack/commit/0d679ab76a8409939329807eb26af9361fd386b4) · 08/12/2026
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(auth): add real-time password validation` · [`d83ae31`](https://github.com/VictorMartinsD/refund-fullstack/commit/d83ae310466ef2d3c5fec9c8c030ffeee563adc8) · 05/12/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `FormEvent` · [`5397f6f`](https://github.com/VictorMartinsD/refund-fullstack/commit/5397f6fc601a63beb1c4805b9aa2b982a7296122) · 08/12/2026
 
 **[template-base-fullstack](https://github.com/VictorMartinsD/template-base-fullstack)** · `docs: add fullstack template README` · [`c744047`](https://github.com/VictorMartinsD/template-base-fullstack/commit/c74404783d6580902c4185327b2bfdd14e62c9f3) · 28/11/2026
 
