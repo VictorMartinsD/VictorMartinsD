@@ -632,11 +632,11 @@ const victor = {
 
 <!--START_SECTION:recent-activity-->
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(web): add email change profile flow` · [`34b2725`](https://github.com/VictorMartinsD/refund-fullstack/commit/34b2725d921339d4cb1a9535e51ec3b851256c37) · 09/12/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `fix(auth): preserve credentials after failed login` · [`f94c881`](https://github.com/VictorMartinsD/refund-fullstack/commit/f94c881a8630dea3995879df6f0f2f3dd427587c) · 11/12/2026
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(api): add secure email change confirmation` · [`716b174`](https://github.com/VictorMartinsD/refund-fullstack/commit/716b174c724e6d28ade7f473d2ed7ab3c4507dcd) · 09/12/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `fix(web): gate email confirmation on availability` · [`def2c2e`](https://github.com/VictorMartinsD/refund-fullstack/commit/def2c2eb922950aa323c225f4d3e21132cb005e1) · 10/12/2026
 
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `Merge branch 'main' of https://github.com/VictorMartinsD/refund-fulls…` · [`b2045e4`](https://github.com/VictorMartinsD/refund-fullstack/commit/b2045e4e0cea914999761081ba4ee5867c31be99) · 08/12/2026
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `fix(api): harden account and email security` · [`26fa7f0`](https://github.com/VictorMartinsD/refund-fullstack/commit/26fa7f03576b4691c7391cf44ba1e7e5a1c2009c) · 10/12/2026
 
 **[template-base-fullstack](https://github.com/VictorMartinsD/template-base-fullstack)** · `docs: add fullstack template README` · [`c744047`](https://github.com/VictorMartinsD/template-base-fullstack/commit/c74404783d6580902c4185327b2bfdd14e62c9f3) · 28/11/2026
 
