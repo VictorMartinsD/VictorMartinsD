@@ -632,11 +632,11 @@ const victor = {
 
 <!--START_SECTION:recent-activity-->
 
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(profile): update email immediately without confirmation` · [`8d77baf`](https://github.com/VictorMartinsD/refund-fullstack/commit/8d77baf9350c6fe5e1b8d83915d49224e383e3a2) · 12/12/2026
+
 **[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `fix(auth): preserve credentials after failed login` · [`f94c881`](https://github.com/VictorMartinsD/refund-fullstack/commit/f94c881a8630dea3995879df6f0f2f3dd427587c) · 11/12/2026
 
 **[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `fix(web): gate email confirmation on availability` · [`def2c2e`](https://github.com/VictorMartinsD/refund-fullstack/commit/def2c2eb922950aa323c225f4d3e21132cb005e1) · 10/12/2026
-
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `fix(api): harden account and email security` · [`26fa7f0`](https://github.com/VictorMartinsD/refund-fullstack/commit/26fa7f03576b4691c7391cf44ba1e7e5a1c2009c) · 10/12/2026
 
 **[template-base-fullstack](https://github.com/VictorMartinsD/template-base-fullstack)** · `docs: add fullstack template README` · [`c744047`](https://github.com/VictorMartinsD/template-base-fullstack/commit/c74404783d6580902c4185327b2bfdd14e62c9f3) · 28/11/2026
 
