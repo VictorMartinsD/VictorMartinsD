@@ -729,14 +729,12 @@ Code                     620 lines           ███████░░░░�
 </div>
 
 <!-- START_SECTION:starred -->
-
 - [**nanocoai/nanoclaw**](https://github.com/nanocoai/nanoclaw) — Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.  
   `TypeScript` • ⭐ 31.3k
 - [**obra/superpowers**](https://github.com/obra/superpowers) — An agentic skills framework & software development methodology that works.  
-  `Shell` • ⭐ 337.1k
+  `Shell` • ⭐ 337.6k
 - [**codecrafters-io/build-your-own-x**](https://github.com/codecrafters-io/build-your-own-x) — Master programming by recreating your favorite technologies from scratch.  
-  `Markdown` • ⭐ 569k
-
+  `Markdown` • ⭐ 569.1k
 <!-- END_SECTION:starred -->
 
 <hr />
