@@ -354,26 +354,32 @@ const victor = {
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>📋 React Forms</h3>
-      <p><i>Formulário responsivo com validação e rascunho persistido</i></p>
+      <h3>💸 Refund Fullstack</h3>
+      <p><i>Gestão de reembolsos com autenticação e comprovantes</i></p>
       <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js">
+      <img src="https://img.shields.io/badge/Render_API-0D0D0D?style=flat-square&logo=render&logoColor=white" alt="Render API">
+      <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma">
+      <img src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+      <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router">
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+      <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" alt="Axios">
+      <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGQ9Ik0yLjU4NCAzLjU4MmEyLjI1IDIuMjUgMCAwIDEgMi4xMTItMS40NzloMTQuNjE3Yy45NDggMCAxLjc5NC41OTUgMi4xMTUgMS40ODdsMi40NCA2Ljc3N2EyLjI1IDIuMjUgMCAwIDEtLjYyNCAyLjQ0M2wtOS42MSA4LjUyYTIuMjUgMi4yNSAwIDAgMS0yLjk2My4wMThMLjc3NiAxMi43NzNhMi4yNSAyLjI1IDAgMCAxLS42NC0yLjQ2N1ptMTIuMDM4IDQuODg3LTkuMTEgNS41MzcgNS43NCA1LjAwN2ExLjIwNiAxLjIwNiAwIDAgMCAxLjU5My0uMDA2bDUuNjQzLTUuMDAxSDE0LjRsNi4yMzktMy45NTdjLjQ4OC0uMzI4LjY5LS45NDcuNDkxLTEuNWwtMS4yNC0zLjQ0NmExLjUzNSAxLjUzNSAwIDAgMC0xLjQ1Ni0xLjAxNUg1LjU0NWExLjUzNSAxLjUzNSAwIDAgMC0xLjQzMSAxLjAxbC0xLjIyOCAzLjM3eiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="Zod">
+      <img src="https://img.shields.io/badge/JWT-2C3E50?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT">
+      <img src="https://img.shields.io/badge/bcrypt-4A5568?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xOCA4aC0xVjZhNSA1IDAgMCAwLTEwIDB2Mkg2YTIgMiAwIDAgMC0yIDJ2MTBhMiAyIDAgMCAwIDIgMmgxMmEyIDIgMCAwIDAgMi0yVjEwYTIgMiAwIDAgMC0yLTJaTTkgNmEzIDMgMCAwIDEgNiAwdjJIOXptNCA5LjczVjE4aC0ydi0yLjI3YTIgMiAwIDEgMSAyIDBaIi8%2BPC9zdmc%2B&logoColor=white" alt="bcrypt">
+      <img src="https://img.shields.io/badge/Multer-E34F26?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xNCAySDZhMiAyIDAgMCAwLTIgMnYxNmEyIDIgMCAwIDAgMiAyaDEyYTIgMiAwIDAgMCAyLTJWOHptMCAyLjVMMTcuNSA4SDE0ek02IDIwVjRoNnY2aDZ2MTB6bTUtMmgydi00aDNsLTQtNC00IDRoM3oiLz48L3N2Zz4%3D&logoColor=white" alt="Multer">
       <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
-      <img src="https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form">
-      <img src="https://img.shields.io/badge/Yup-4B32C3?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGQ9Ik0yMSAxNi41YzAgLjM4LS4yMS43MS0uNTMuODhsLTcuOSA0LjQ0Yy0uMTYuMTItLjM2LjE4LS41Ny4xOHMtLjQxLS4wNi0uNTctLjE4bC03LjktNC40NEEuOTkuOTkgMCAwIDEgMyAxNi41di05YzAtLjM4LjIxLS43MS41My0uODhsNy45LTQuNDRjLjE2LS4xMi4zNi0uMTguNTctLjE4cy40MS4wNi41Ny4xOGw3LjkgNC40NGMuMzIuMTcuNTMuNS41My44OHpNMTIgNC4xNSA1IDguMDl2Ny44Mmw3IDMuOTQgNy0zLjk0VjguMDl6Ii8%2BPC9zdmc%2B&logoColor=white" alt="Yup">
-      <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjciIGN5PSI2IiByPSIzIi8+PGNpcmNsZSBjeD0iMTciIGN5PSI2IiByPSIzIi8+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMyIgcj0iNyIvPjwvc3ZnPg==" alt="Zustand">
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xLjUgMGgyMWwtMS45MSAyMS41NjNMMTEuOTU1IDI0bC04LjU0Mi0yLjQzN0wxLjUgMHptMTcuMDkgNC40MTNMNS40MSA0LjQxbC4yMTMgMi42MjIgMTAuMTI1LjAwMi0uMjU1IDIuNzE2aC02LjY0bC4yNCAyLjU3M2g2LjE4MmwtLjM2NiAzLjUyMy0yLjkxLjgwNC0yLjk1Ni0uODEtLjE4OC0yLjExaC0yLjYxbC4yOSAzLjg1NUwxMiAxOS4yODhsNS4zNzMtMS41M0wxOC41OSA0LjQxNHoiLz48L3N2Zz4%3D&logoColor=white" alt="CSS3">
       <img src="https://img.shields.io/badge/LocalStorage-455A64?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGQ9Ik0xMiAzQzcuNTggMyA0IDQuNzkgNCA3czMuNTggNCA4IDQgOC0xLjc5IDgtNC0zLjU4LTQtOC00TTQgOXYzYzAgMi4yMSAzLjU4IDQgOCA0czgtMS43OSA4LTRWOWMwIDIuMjEtMy41OCA0LTggNHMtOC0xLjc5LTgtNG0wIDV2M2MwIDIuMjEgMy41OCA0IDggNHM4LTEuNzkgOC00di0zYzAgMi4yMS0zLjU4IDQtOCA0cy04LTEuNzktOC00Ii8%2BPC9zdmc%2B&logoColor=white" alt="LocalStorage">
       <ul>
-        <li>Formulário tipado com <code>React Hook Form</code> e validação declarativa com <code>Yup</code>.</li>
-        <li>Horários derivados da data, com bloqueio de domingos e datas inválidas.</li>
-        <li>Rascunho persistido em <code>localStorage</code> via <code>Zustand</code>.</li>
+        <li>Solicitações de reembolso com upload de comprovantes.</li>
+        <li>Acesso <code>employee</code>/<code>manager</code> com sessão <code>JWT</code>.</li>
+        <li>Busca paginada com <code>Prisma</code> e <code>SQLite</code>.</li>
       </ul>
       <br>
-      <a href="https://github.com/VictorMartinsD/react-forms"><img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-GitHub-181717?style=flat-square&logo=github" alt="Ver Repositório"></a>&nbsp;&nbsp;&nbsp;
-      <a href="https://victormartinsd.github.io/react-forms/"><img src="https://img.shields.io/badge/Acessar%20Deploy-GitHub%20Pages-2088FF?style=flat-square&logo=rocket&logoColor=white&labelColor=22272E" alt="Acessar Deploy"></a>&nbsp;&nbsp;&nbsp;
-      <a href="https://lnkd.in/p/d6GzVizf"><img src="https://img.shields.io/badge/Assistir%20v%C3%ADdeo-LinkedIn-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwb2x5Z29uIHBvaW50cz0iNSwzIDE5LDEyIDUsMjEiLz48L3N2Zz4=&logoColor=white" alt="Assistir apresentação em vídeo no LinkedIn"></a>
+      <a href="https://github.com/VictorMartinsD/refund-fullstack"><img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-GitHub-181717?style=flat-square&logo=github" alt="Ver Repositório"></a>&nbsp;&nbsp;&nbsp;
+      <a href="https://refund-fullstack-ebon.vercel.app/"><img src="https://img.shields.io/badge/Acessar%20Deploy-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Acessar Deploy"></a>
     </td>
     <td width="50%" valign="top">
       <h3>🎬 Viral Cutter</h3>
@@ -435,19 +441,23 @@ const victor = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔌 Product Catalog API</h3>
-      <p><i>API REST para validação de produtos com Node.js e TypeScript</i></p>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+      <h3>📋 React Forms</h3>
+      <p><i>Formulário responsivo com validação e rascunho persistido</i></p>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js">
-      <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGQ9Ik0yLjU4NCAzLjU4MmEyLjI1IDIuMjUgMCAwIDEgMi4xMTItMS40NzloMTQuNjE3Yy45NDggMCAxLjc5NC41OTUgMi4xMTUgMS40ODdsMi40NCA2Ljc3N2EyLjI1IDIuMjUgMCAwIDEtLjYyNCAyLjQ0M2wtOS42MSA4LjUyYTIuMjUgMi4yNSAwIDAgMS0yLjk2My4wMThMLjc3NiAxMi43NzNhMi4yNSAyLjI1IDAgMCAxLS42NC0yLjQ2N1ptMTIuMDM4IDQuODg3LTkuMTEgNS41MzcgNS43NCA1LjAwN2ExLjIwNiAxLjIwNiAwIDAgMCAxLjU5My0uMDA2bDUuNjQzLTUuMDAxSDE0LjRsNi4yMzktMy45NTdjLjQ4OC0uMzI4LjY5LS45NDcuNDkxLTEuNWwtMS4yNC0zLjQ0NmExLjUzNSAxLjUzNSAwIDAgMC0xLjQ1Ni0xLjAxNUg1LjU0NWExLjUzNSAxLjUzNSAwIDAgMC0xLjQzMSAxLjAxbC0xLjIyOCAzLjM3eiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="Zod">
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+      <img src="https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form">
+      <img src="https://img.shields.io/badge/Yup-4B32C3?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGQ9Ik0yMSAxNi41YzAgLjM4LS4yMS43MS0uNTMuODhsLTcuOSA0LjQ0Yy0uMTYuMTItLjM2LjE4LS41Ny4xOHMtLjQxLS4wNi0uNTctLjE4bC03LjktNC40NEEuOTkuOTkgMCAwIDEgMyAxNi41di05YzAtLjM4LjIxLS43MS41My0uODhsNy45LTQuNDRjLjE2LS4xMi4zNi0uMTguNTctLjE4cy40MS4wNi41Ny4xOGw3LjkgNC40NGMuMzIuMTcuNTMuNS41My44OHpNMTIgNC4xNSA1IDguMDl2Ny44Mmw3IDMuOTQgNy0zLjk0VjguMDl6Ii8%2BPC9zdmc%2B&logoColor=white" alt="Yup">
+      <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjciIGN5PSI2IiByPSIzIi8+PGNpcmNsZSBjeD0iMTciIGN5PSI2IiByPSIzIi8+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMyIgcj0iNyIvPjwvc3ZnPg==&logoColor=white" alt="Zustand">
       <ul>
-        <li>API REST modular com <code>Node.js</code>, <code>TypeScript</code> e <code>Express</code>.</li>
-        <li>Validação de produtos com <code>Zod</code> e regras de entrada tipadas.</li>
-        <li>Rotas, middleware e tratamento centralizado de erros HTTP.</li>
+        <li>Formulário tipado com <code>React Hook Form</code> e validação declarativa com <code>Yup</code>.</li>
+        <li>Horários derivados da data, com bloqueio de domingos e datas inválidas.</li>
+        <li>Rascunho persistido em <code>localStorage</code> via <code>Zustand</code>.</li>
       </ul>
       <br>
-      <a href="https://github.com/VictorMartinsD/product-catalog-api"><img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-GitHub-181717?style=flat-square&logo=github" alt="Ver Repositório"></a>
+      <a href="https://github.com/VictorMartinsD/react-forms"><img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-GitHub-181717?style=flat-square&logo=github" alt="Ver Repositório"></a>&nbsp;&nbsp;&nbsp;
+      <a href="https://victormartinsd.github.io/react-forms/"><img src="https://img.shields.io/badge/Acessar%20Deploy-GitHub%20Pages-2088FF?style=flat-square&logo=rocket&logoColor=white&labelColor=22272E" alt="Acessar Deploy"></a>&nbsp;&nbsp;&nbsp;
+      <a href="https://lnkd.in/p/d6GzVizf"><img src="https://img.shields.io/badge/Assistir%20v%C3%ADdeo-LinkedIn-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMjQgMjQiIGZpbGw9IndoaXRlIj48cG9seWdvbiBwb2ludHM9IjUsMyAxOSwxMiA1LDIxIi8+PC9zdmc+&logoColor=white" alt="Assistir apresentação em vídeo no LinkedIn"></a>
     </td>
     <td width="50%" valign="top">
       <h3>💱 Convert Money</h3>
@@ -585,6 +595,21 @@ const victor = {
   <br>
   <table width="100%">
     <tr>
+      <td width="50%" valign="top">
+        <h3>🔌 Product Catalog API</h3>
+        <p><i>API REST para validação de produtos com Node.js e TypeScript</i></p>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js">
+        <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGQ9Ik0yLjU4NCAzLjU4MmEyLjI1IDIuMjUgMCAwIDEgMi4xMTItMS40NzloMTQuNjE3Yy45NDggMCAxLjc5NC41OTUgMi4xMTUgMS40ODdsMi40NCA2Ljc3N2EyLjI1IDIuMjUgMCAwIDEtLjYyNCAyLjQ0M2wtOS42MSA4LjUyYTIuMjUgMi4yNSAwIDAgMS0yLjk2My4wMThMLjc3NiAxMi43NzNhMi4yNSAyLjI1IDAgMCAxLS42NC0yLjQ2N1ptMTIuMDM4IDQuODg3LTkuMTEgNS41MzcgNS43NCA1LjAwN2ExLjIwNiAxLjIwNiAwIDAgMCAxLjU5My0uMDA2bDUuNjQzLTUuMDAxSDE0LjRsNi4yMzktMy45NTdjLjQ4OC0uMzI4LjY5LS45NDcuNDkxLTEuNWwtMS4yNC0zLjQ0NmExLjUzNSAxLjUzNSAwIDAgMC0xLjQ1Ni0xLjAxNUg1LjU0NWExLjUzNSAxLjUzNSAwIDAgMC0xLjQzMSAxLjAxbC0xLjIyOCAzLjM3eiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="Zod">
+        <ul>
+          <li>API REST modular com <code>Node.js</code>, <code>TypeScript</code> e <code>Express</code>.</li>
+          <li>Validação de produtos com <code>Zod</code> e regras de entrada tipadas.</li>
+          <li>Rotas, middleware e tratamento centralizado de erros HTTP.</li>
+        </ul>
+        <br>
+        <a href="https://github.com/VictorMartinsD/product-catalog-api"><img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-GitHub-181717?style=flat-square&logo=github" alt="Ver Repositório"></a>
+      </td>
       <td width="50%" valign="top">
         <h3>🎫 Support Tickets</h3>
         <p><i>API de tickets de suporte com Node.js nativo</i></p>
