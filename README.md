@@ -657,11 +657,11 @@ const victor = {
 
 <!--START_SECTION:recent-activity-->
 
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `docs(readme): update desktop preview to animated GIF` · [`5539817`](https://github.com/VictorMartinsD/refund-fullstack/commit/5539817fddd5764c0abefaf88afb8aa09ad499de) · 17/12/2026
+
+**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `docs: add complete bilingual README` · [`f9c6b94`](https://github.com/VictorMartinsD/refund-fullstack/commit/f9c6b94c40bd4f5817890cb3074aeeb7a322f1fe) · 15/12/2026
+
 **[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `refactor(web): replace deprecated FormEvent with SubmitEvent` · [`0452bde`](https://github.com/VictorMartinsD/refund-fullstack/commit/0452bde9dbcf49aa63f66ef87b0718513e7e9456) · 14/12/2026
-
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(navigation): redirect home after profile updates` · [`f3f70aa`](https://github.com/VictorMartinsD/refund-fullstack/commit/f3f70aaf63f736d4291cf3b320a3eaa343cd1807) · 13/12/2026
-
-**[refund-fullstack](https://github.com/VictorMartinsD/refund-fullstack)** · `feat(profile): update email immediately without confirmation` · [`8d77baf`](https://github.com/VictorMartinsD/refund-fullstack/commit/8d77baf9350c6fe5e1b8d83915d49224e383e3a2) · 12/12/2026
 
 **[template-base-fullstack](https://github.com/VictorMartinsD/template-base-fullstack)** · `docs: add fullstack template README` · [`c744047`](https://github.com/VictorMartinsD/template-base-fullstack/commit/c74404783d6580902c4185327b2bfdd14e62c9f3) · 28/11/2026
 
