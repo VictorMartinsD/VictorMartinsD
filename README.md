@@ -717,28 +717,28 @@ Domingo                  132 commits         ███░░░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 55 mins (66.99%)
+⏱ AI Coding Time: 53 mins (71.05%)
 
-✍️ 54 lines written by AI, 30 lines written by hand (64.29% AI-written)
+✍️ 48 lines written by AI, 30 lines written by hand (61.54% AI-written)
 
-🔤 475,151 Input Tokens, 268,863 Output Tokens
+🔤 448,387 Input Tokens, 117,441 Output Tokens
 
-💵 $2.24 Estimated AI Cost This Week
+💵 $2.16 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 15 AI Prompts
+🧠 8 AI Sessions, 14 AI Prompts
 
-GPT                      170 lines           ██████████████████████░░░   89.47 % 
-Code                     20 lines            ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
+GPT                      164 lines           ██████████████████████░░░   89.13 % 
+Code                     20 lines            ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 64.29% of written lines came from AI
-📄 Detailed Prompter — average 957 characters per prompt
+⚖️ Balanced with AI — 61.54% of written lines came from AI
+📄 Detailed Prompter — average 1,009 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 14.03% of changed lines were hand-edited
+🚀 High AI Trust — 14.42% of changed lines were hand-edited
 ```
 
 
- Last Updated on 18/12/2026 11:49:41 UTC
+ Last Updated on 19/12/2026 11:17:02 UTC
 <!--END_SECTION:waka-->
 <!-- prettier-ignore-end -->
 
